@@ -1,0 +1,151 @@
+behaviour,situation,scenario,label,ratings,societies,mean_rating,mean_of_society_means,lowest_society,lowest_society_mean,highest_society,highest_society_mean,society_range,appropriate_percent
+eat,in a restaurant,eat in a restaurant,Eat in a restaurant,5575,90,5.54,5.561,Central African Republic,4.294,Netherlands,6.0,1.706,94.9
+talk,in a public park,talk (have a conversation) in a public park,Talk in a public park,5565,90,5.236,5.264,Somalia,3.475,Finland,5.899,2.424,92.3
+read a newspaper,in a public park,read the newspaper in a public park,Read a newspaper in a public park,5531,90,5.224,5.25,Central African Republic,3.5,Ireland,5.913,2.413,93.3
+eat,at a party,eat at a party,Eat at a party,5546,90,5.174,5.183,Saudi Arabia,4.238,Finland,5.885,1.647,92.9
+talk,at a party,talk (have a conversation) at a party,Talk at a party,5559,90,5.169,5.174,Central African Republic,3.343,Sri Lanka,5.955,2.612,91.1
+talk,in a restaurant,talk (have a conversation) in a restaurant,Talk in a restaurant,5590,90,5.127,5.165,Central African Republic,3.07,Sweden,5.848,2.778,92.1
+cry,at a funeral,cry (shed tears) at a funeral ceremony,Cry at a funeral,5545,90,5.127,5.152,Somalia,3.622,Finland,5.925,2.303,91.1
+listen to music on headphones,on a bus,listen to music on headphones on a bus,Listen to music on headphones on a bus,5600,90,5.111,5.135,Rwanda,3.462,Iceland,5.906,2.444,90.7
+listen to music on headphones,in a public park,listen to music on headphones in a public park,Listen to music on headphones in a public park,5596,90,5.116,5.13,Zambia,3.315,Finland,5.952,2.637,90.7
+sing,at a party,sing at a party,Sing at a party,5556,90,5.039,5.062,Somalia,3.531,Croatia,5.843,2.312,91.1
+use a mobile phone,in a public park,use a mobile phone in a public park,Use a mobile phone in a public park,5554,90,5.006,5.021,Central African Republic,3.299,Finland,5.677,2.378,90.4
+read a newspaper,in a library,read the newspaper in the library,Read a newspaper in a library,5565,90,4.922,4.979,Central African Republic,3.382,Finland,5.913,2.531,87.1
+read a newspaper,on a bus,read the newspaper on a bus,Read a newspaper on a bus,5601,90,4.918,4.963,Central African Republic,3.551,Ireland,5.692,2.141,90.4
+talk,on the sidewalk,talk (have a conversation) on a city sidewalk,Talk on the sidewalk,5565,90,4.834,4.833,Central African Republic,2.435,Slovenia,5.74,3.305,85.8
+eat,in a public park,eat in a public park,Eat in a public park,5536,90,4.814,4.832,Somalia,3.289,Finland,5.746,2.457,87.8
+use a mobile phone,on a bus,use a mobile phone on a bus,Use a mobile phone on a bus,5563,90,4.719,4.756,Mozambique,3.322,Croatia,5.759,2.437,84.0
+listen to music on headphones,on the sidewalk,listen to music on headphones on a city sidewalk,Listen to music on headphones on the sidewalk,5602,90,4.691,4.724,Central African Republic,2.231,United Kingdom,5.732,3.501,81.3
+laugh out loud,at a party,laugh out loud at a party,Laugh out loud at a party,5614,90,4.702,4.699,Somalia,2.909,Ireland,5.915,3.006,81.5
+talk,on a bus,talk (have a conversation) on a bus,Talk on a bus,5604,90,4.551,4.59,Central African Republic,3.191,Slovenia,5.472,2.281,84.5
+rest or sleep,in a public park,"rest (stay still, close one's eyes, and relax) in a public park",Rest or sleep in a public park,5604,90,4.505,4.585,Rwanda,2.377,Slovenia,5.864,3.487,78.7
+talk,at work,talk (have a conversation) at the workplace,Talk at work,5568,90,4.48,4.525,Yemen,3.191,Finland,5.672,2.481,80.2
+rest or sleep,on a bus,"rest (stay still, close one's eyes, and relax) on a bus",Rest or sleep on a bus,5544,90,4.454,4.487,Central African Republic,3.014,Singapore,5.579,2.565,79.6
+cry,at the movies,cry (shed tears) at the movies,Cry at the movies,5551,90,4.435,4.444,Central African Republic,2.429,Finland,5.571,3.142,80.5
+laugh out loud,in a public park,laugh out loud in a public park,Laugh out loud in a public park,5591,90,4.432,4.428,Saudi Arabia,2.19,Finland,5.773,3.583,77.0
+listen to music on headphones,in a library,listen to music on headphones in the library,Listen to music on headphones in a library,5551,90,4.432,4.413,Central African Republic,2.638,Ireland,5.689,3.051,75.7
+eat,at the movies,eat at the movies,Eat at the movies,5569,90,4.401,4.384,Azerbaijan,2.525,Croatia,5.373,2.848,77.2
+use a mobile phone,on the sidewalk,use a mobile phone on a city sidewalk,Use a mobile phone on the sidewalk,5511,90,4.338,4.359,Central African Republic,2.224,Kazakhstan,5.432,3.208,74.2
+flirt,at a party,flirt at a party,Flirt at a party,5541,89,4.354,4.349,Saudi Arabia,1.636,Ireland,5.5,3.864,76.9
+use a mobile phone,at a party,use a mobile phone at a party,Use a mobile phone at a party,5633,90,4.305,4.308,Poland,2.849,Azerbaijan,5.231,2.382,74.5
+read a newspaper,on the sidewalk,read the newspaper on a city sidewalk,Read a newspaper on the sidewalk,5578,90,4.252,4.284,Central African Republic,2.261,Kazakhstan,5.458,3.197,72.9
+use a mobile phone,in a restaurant,use a mobile phone in a restaurant,Use a mobile phone in a restaurant,5552,90,4.21,4.228,France,3.083,Singapore,5.205,2.122,72.3
+read a newspaper,in a restaurant,read the newspaper in a restaurant,Read a newspaper in a restaurant,5512,90,4.185,4.204,Somalia,3.22,Costa Rica,5.238,2.018,73.3
+eat,at work,eat at the workplace,Eat at work,5572,90,4.14,4.174,Central African Republic,2.642,Finland,5.522,2.88,70.7
+sing,in a public park,sing in a public park,Sing in a public park,5519,90,4.135,4.114,Saudi Arabia,2.522,Greece,5.079,2.557,74.0
+laugh out loud,on the sidewalk,laugh out loud on a city sidewalk,Laugh out loud on the sidewalk,5562,90,4.084,4.09,Saudi Arabia,2.45,Finland,5.594,3.144,68.2
+kiss,at a party,kiss (on the mouth) at a party,Kiss at a party,5510,88,4.052,4.078,Yemen,2.0,United Kingdom,5.261,3.261,68.5
+eat,on the sidewalk,eat on a city sidewalk,Eat on the sidewalk,5670,90,4.093,4.056,Benin,2.279,Netherlands,5.256,2.977,68.9
+rest or sleep,at the movies,"rest (stay still, close one's eyes, and relax) at the movies",Rest or sleep at the movies,5566,90,4.04,4.045,Central African Republic,2.25,Kazakhstan,5.255,3.005,66.5
+talk,in a job interview,talk (have a conversation) in a job interview,Talk in a job interview,5567,90,4.032,4.028,Rwanda,1.94,Finland,5.5,3.56,64.8
+cry,in a public park,cry (shed tears) in a public park,Cry in a public park,5556,90,4.02,4.014,Benin,2.569,Greece,5.115,2.546,68.0
+flirt,in a public park,flirt in a public park,Flirt in a public park,5505,89,3.959,3.969,Saudi Arabia,1.36,Slovenia,5.17,3.81,67.8
+rest or sleep,in a library,"rest (stay still, close one's eyes, and relax) in the library",Rest or sleep in a library,5583,90,3.86,3.893,Rwanda,2.2,Japan,5.241,3.041,61.9
+flirt,in a restaurant,flirt in a restaurant,Flirt in a restaurant,5518,89,3.851,3.856,Saudi Arabia,1.227,Denmark,4.897,3.67,65.0
+sing,on the sidewalk,sing on a city sidewalk,Sing on the sidewalk,5582,90,3.847,3.823,Central African Republic,2.382,Greece,4.753,2.371,63.3
+cry,on the sidewalk,cry (shed tears) on a city sidewalk,Cry on the sidewalk,5600,90,3.811,3.801,Benin,2.169,Kazakhstan,4.833,2.664,59.9
+kiss,in a public park,kiss (on the mouth) in a public park,Kiss in a public park,5446,87,3.756,3.773,Yemen,1.778,Finland,5.279,3.501,60.5
+listen to music on headphones,in a restaurant,listen to music on headphones in a restaurant,Listen to music on headphones in a restaurant,5569,90,3.748,3.755,Martinique,2.88,Sri Lanka,5.1,2.22,57.0
+use a mobile phone,at work,use a mobile phone at the workplace,Use a mobile phone at work,5536,90,3.723,3.744,Peru,2.844,Turkey,4.765,1.921,57.7
+rest or sleep,at a party,"rest (stay still, close one's eyes, and relax) at a party",Rest or sleep at a party,5577,90,3.67,3.687,Rwanda,1.957,Kazakhstan,5.019,3.062,54.1
+bargain,in a public park,"bargain (exchange goods, services, or privileges) in a public park",Bargain in a public park,5563,90,3.603,3.656,Rwanda,2.925,Caribbean,4.5,1.575,55.9
+flirt,at the movies,flirt at the movies,Flirt at the movies,5530,89,3.638,3.642,Saudi Arabia,1.304,Greece,4.69,3.386,58.0
+flirt,on the sidewalk,flirt on a city sidewalk,Flirt on the sidewalk,5515,89,3.649,3.633,Saudi Arabia,1.333,Denmark,5.0,3.667,57.5
+read a newspaper,at work,read the newspaper at the workplace,Read a newspaper at work,5584,90,3.6,3.632,Taiwan,2.762,Finland,4.78,2.018,53.8
+kiss,on the sidewalk,kiss (on the mouth) on a city sidewalk,Kiss on the sidewalk,5455,88,3.576,3.59,Yemen,1.865,Italy,5.065,3.2,55.1
+kiss,at the movies,kiss (on the mouth) at the movies,Kiss at the movies,5439,88,3.581,3.587,Morocco,2.27,Finland,4.655,2.385,54.2
+cry,on a bus,cry (shed tears) on a bus,Cry on a bus,5552,90,3.571,3.567,Rwanda,2.113,Finland,4.703,2.59,51.6
+use a mobile phone,in a library,use a mobile phone in the library,Use a mobile phone in a library,5565,90,3.564,3.563,France,2.438,Singapore,4.974,2.536,53.1
+bargain,on the sidewalk,"bargain (exchange goods, services, or privileges) on a city sidewalk",Bargain on the sidewalk,5540,90,3.519,3.51,Turkey,2.354,Kazakhstan,4.562,2.208,52.2
+kiss,in a restaurant,kiss (on the mouth) in a restaurant,Kiss in a restaurant,5539,88,3.427,3.473,Yemen,1.667,Iceland,4.879,3.212,51.6
+rest or sleep,in a restaurant,"rest (stay still, close one's eyes, and relax) in a restaurant",Rest or sleep in a restaurant,5560,90,3.39,3.44,Brazil,1.882,Japan,5.083,3.201,45.5
+listen to music on headphones,at work,listen to music on headphones at the workplace,Listen to music on headphones at work,5548,90,3.409,3.43,Zimbabwe,1.774,Finland,4.855,3.081,47.4
+laugh out loud,in a restaurant,laugh out loud in a restaurant,Laugh out loud in a restaurant,5589,90,3.434,3.429,Saudi Arabia,2.091,Finland,5.507,3.416,46.6
+cry,at a party,cry (shed tears) at a party,Cry at a party,5538,90,3.431,3.416,Benin,2.138,Finland,4.736,2.598,46.5
+eat,on a bus,eat on a bus,Eat on a bus,5616,90,3.426,3.411,South Korea,2.49,Finland,4.273,1.783,48.6
+talk,at a funeral,talk (have a conversation) at a funeral ceremony,Talk at a funeral,5602,90,3.297,3.333,Saudi Arabia,2.045,Finland,4.5,2.455,46.0
+rest or sleep,on the sidewalk,"rest (stay still, close one's eyes, and relax) on a city sidewalk",Rest or sleep on the sidewalk,5549,90,3.305,3.312,Rwanda,1.44,Kazakhstan,4.904,3.464,43.7
+cry,in a library,cry (shed tears) in the library,Cry in a library,5606,90,3.287,3.31,Rwanda,2.19,Greece,4.193,2.003,40.5
+cry,in a restaurant,cry (shed tears) in a restaurant,Cry in a restaurant,5588,90,3.315,3.305,Benin,2.068,Finland,4.323,2.255,41.1
+laugh out loud,at the movies,laugh out loud at the movies,Laugh out loud at the movies,5504,90,3.281,3.302,Saudi Arabia,1.857,Iceland,5.033,3.176,46.2
+laugh out loud,at work,laugh out loud at the workplace,Laugh out loud at work,5547,90,3.286,3.298,Saudi Arabia,1.6,Finland,5.443,3.843,42.7
+cry,at work,cry (shed tears) at the workplace,Cry at work,5553,90,3.252,3.266,Benin,1.915,Israel,4.353,2.438,38.7
+bargain,at work,"bargain (exchange goods, services, or privileges) at the workplace",Bargain at work,5581,90,3.217,3.265,Serbia,2.374,Israel,4.099,1.725,41.7
+bargain,at a party,"bargain (exchange goods, services, or privileges) at a party",Bargain at a party,5581,90,3.198,3.265,Taiwan,2.311,Benin,4.448,2.137,41.3
+bargain,in a restaurant,"bargain (exchange goods, services, or privileges) in a restaurant",Bargain in a restaurant,5545,89,3.154,3.208,Serbia,1.875,Argentina,4.347,2.472,41.4
+flirt,on a bus,flirt on a bus,Flirt on a bus,5475,89,3.203,3.206,Saudi Arabia,1.364,Denmark,4.421,3.057,44.4
+rest or sleep,at work,"rest (stay still, close one's eyes, and relax) at the workplace",Rest or sleep at work,5549,90,3.175,3.201,Rwanda,1.481,Japan,4.841,3.36,41.0
+laugh out loud,on a bus,laugh out loud on a bus,Laugh out loud on a bus,5544,90,3.186,3.18,Saudi Arabia,1.619,Finland,4.935,3.316,38.4
+sing,in a restaurant,sing in a restaurant,Sing in a restaurant,5546,90,3.076,3.071,Saudi Arabia,1.792,Georgia,4.807,3.015,35.9
+listen to music on headphones,at a party,listen to music on headphones at a party,Listen to music on headphones at a party,5596,90,3.04,3.013,Zimbabwe,2.235,Kazakhstan,4.163,1.928,32.4
+sing,at work,sing at the workplace,Sing at work,5541,90,3.011,3.01,Saudi Arabia,1.864,Denmark,3.82,1.956,33.4
+flirt,in a library,flirt in the library,Flirt in a library,5540,89,3.044,2.995,Saudi Arabia,1.364,Slovenia,4.42,3.056,37.9
+read a newspaper,at a party,read the newspaper at a party,Read a newspaper at a party,5619,90,2.968,2.987,Zimbabwe,2.028,Kazakhstan,4.019,1.991,30.4
+eat,at a funeral,eat at a funeral ceremony,Eat at a funeral,5547,90,2.974,2.972,Hungary,1.616,Zimbabwe,4.806,3.19,37.6
+kiss,on a bus,kiss (on the mouth) on a bus,Kiss on a bus,5458,88,2.93,2.951,Morocco,1.553,Italy,4.486,2.933,33.3
+bargain,on a bus,"bargain (exchange goods, services, or privileges) on a bus",Bargain on a bus,5589,90,2.911,2.948,Bosnia and Herzegovina,2.089,Benin,4.25,2.161,31.8
+listen to music on headphones,at the movies,listen to music on headphones at the movies,Listen to music on headphones at the movies,5557,90,2.96,2.947,Mozambique,2.232,Kazakhstan,4.306,2.074,31.7
+rest or sleep,at a funeral,"rest (stay still, close one's eyes, and relax) at a funeral ceremony",Rest or sleep at a funeral,5524,90,2.892,2.897,Saudi Arabia,1.773,South Korea,4.197,2.424,33.5
+use a mobile phone,at a funeral,use a mobile phone at a funeral ceremony,Use a mobile phone at a funeral,5584,90,2.804,2.828,Hungary,1.75,Finland,5.225,3.475,29.4
+argue,in a public park,argue in a public park,Argue in a public park,5612,90,2.815,2.801,Saudi Arabia,1.455,Finland,4.8,3.345,25.7
+talk,in a library,talk (have a conversation) in the library,Talk in a library,5599,90,2.792,2.796,Turkey,1.75,Denmark,3.931,2.181,25.0
+argue,on the sidewalk,argue on a city sidewalk,Argue on the sidewalk,5596,90,2.745,2.743,Saudi Arabia,1.5,Finland,4.083,2.583,22.5
+bargain,in a job interview,"bargain (exchange goods, services, or privileges) in a job interview",Bargain in a job interview,5524,90,2.729,2.733,Japan,1.691,Iceland,4.275,2.584,31.5
+curse or swear,at a party,curse/swear (use foul language) at a party,Curse or swear at a party,5591,90,2.734,2.723,Armenia,1.5,Ireland,4.447,2.947,30.2
+sing,on a bus,sing on a bus,Sing on a bus,5569,90,2.735,2.718,Japan,1.592,India,3.763,2.171,24.4
+use a mobile phone,at the movies,use a mobile phone at the movies,Use a mobile phone at the movies,5613,90,2.632,2.682,France,1.952,Benin,4.45,2.498,22.1
+read a newspaper,at the movies,read the newspaper at the movies,Read a newspaper at the movies,5607,90,2.685,2.674,Mozambique,1.87,Netherlands,3.324,1.454,21.1
+argue,at work,argue at the workplace,Argue at work,5531,90,2.651,2.645,Saudi Arabia,1.409,Denmark,4.367,2.958,23.9
+kiss,in a library,kiss (on the mouth) in the library,Kiss in a library,5470,88,2.641,2.645,Azerbaijan,1.656,Finland,4.532,2.876,24.0
+sing,at a funeral,sing at a funeral ceremony,Sing at a funeral,5563,90,2.565,2.643,Saudi Arabia,1.043,Caribbean,4.909,3.866,29.0
+bargain,in a library,"bargain (exchange goods, services, or privileges) in the library",Bargain in a library,5550,90,2.614,2.626,Taiwan,1.892,Benin,4.034,2.142,22.6
+argue,at a party,argue at a party,Argue at a party,5557,90,2.608,2.598,Saudi Arabia,1.667,Denmark,4.096,2.429,19.8
+bargain,at the movies,"bargain (exchange goods, services, or privileges) at the movies",Bargain at the movies,5562,90,2.51,2.551,North Macedonia,1.854,Benin,3.914,2.06,20.0
+laugh out loud,in a job interview,laugh out loud in a job interview,Laugh out loud in a job interview,5541,90,2.516,2.514,Saudi Arabia,1.238,Finland,4.917,3.679,22.8
+flirt,at work,flirt at the workplace,Flirt at work,5506,89,2.534,2.512,Rwanda,1.304,Greece,3.378,2.074,19.9
+eat,in a library,eat in the library,Eat in a library,5591,90,2.5,2.448,Zimbabwe,1.606,Finland,3.938,2.332,19.5
+talk,at the movies,talk (have a conversation) at the movies,Talk at the movies,5498,90,2.428,2.424,Sweden,1.831,Benin,3.621,1.79,17.1
+curse or swear,on the sidewalk,curse/swear (use foul language) on a city sidewalk,Curse or swear on the sidewalk,5583,90,2.456,2.418,Iran,1.46,Finland,4.062,2.602,19.3
+shout,in a public park,shout in anger in a public park,Shout in a public park,5566,90,2.393,2.388,Georgia,1.604,Colombia,3.206,1.602,15.8
+cry,in a job interview,cry (shed tears) in a job interview,Cry in a job interview,5601,90,2.361,2.371,Benin,1.776,Saudi Arabia,3.5,1.724,14.0
+shout,on the sidewalk,shout in anger on a city sidewalk,Shout on the sidewalk,5614,90,2.354,2.367,Saudi Arabia,1.571,Kazakhstan,2.98,1.409,14.4
+curse or swear,in a public park,curse/swear (use foul language) in a public park,Curse or swear in a public park,5518,90,2.372,2.341,Saudi Arabia,1.217,Finland,4.191,2.974,17.1
+argue,in a restaurant,argue in a restaurant,Argue in a restaurant,5561,90,2.332,2.312,Saudi Arabia,1.227,Finland,3.757,2.53,13.3
+argue,on a bus,argue on a bus,Argue on a bus,5554,90,2.328,2.305,Rwanda,1.326,Finland,3.58,2.254,12.9
+kiss,at work,kiss (on the mouth) at the workplace,Kiss at work,5436,88,2.273,2.27,Azerbaijan,1.387,Finland,3.215,1.828,14.6
+shout,at a party,shout in anger at a party,Shout at a party,5586,90,2.253,2.249,Rwanda,1.49,Somalia,2.844,1.354,12.4
+argue,in a job interview,argue in a job interview,Argue in a job interview,5553,90,2.141,2.11,Saudi Arabia,1.238,Denmark,4.196,2.958,13.9
+shout,at a funeral,shout in anger at a funeral ceremony,Shout at a funeral,5601,90,2.082,2.107,Japan,1.407,Uruguay,3.042,1.635,14.6
+kiss,at a funeral,kiss (on the mouth) at a funeral ceremony,Kiss at a funeral,5499,88,2.089,2.103,Azerbaijan,1.208,Costa Rica,3.333,2.125,13.0
+curse or swear,at the movies,curse/swear (use foul language) at the movies,Curse or swear at the movies,5555,90,2.082,2.08,Saudi Arabia,1.304,Finland,3.186,1.882,10.8
+curse or swear,at work,curse/swear (use foul language) at the workplace,Curse or swear at work,5569,90,2.074,2.068,Azerbaijan,1.328,Sweden,3.077,1.749,11.1
+curse or swear,in a restaurant,curse/swear (use foul language) in a restaurant,Curse or swear in a restaurant,5550,90,2.098,2.061,Saudi Arabia,1.174,Finland,3.431,2.257,11.1
+curse or swear,on a bus,curse/swear (use foul language) on a bus,Curse or swear on a bus,5609,90,2.092,2.059,Azerbaijan,1.102,Sweden,3.375,2.273,10.9
+shout,at work,shout in anger at the workplace,Shout at work,5576,90,2.056,2.052,Saudi Arabia,1.3,Russia,2.701,1.401,9.6
+sing,at the movies,sing at the movies,Sing at the movies,5572,90,2.036,2.013,North Macedonia,1.426,Pakistan,3.109,1.683,11.4
+rest or sleep,in a job interview,"rest (stay still, close one's eyes, and relax) in a job interview",Rest or sleep in a job interview,5526,90,1.994,1.988,Brazil,1.198,South Korea,3.197,1.999,11.9
+read a newspaper,in a job interview,read the newspaper in a job interview,Read a newspaper in a job interview,5577,90,2.022,1.97,Slovenia,1.149,Somalia,3.068,1.919,11.5
+sing,in a job interview,sing in a job interview,Sing in a job interview,5543,90,2.01,1.969,Saudi Arabia,1.091,Finland,2.849,1.758,10.3
+laugh out loud,in a library,laugh out loud in the library,Laugh out loud in a library,5617,90,1.974,1.942,Zimbabwe,1.324,Finland,3.47,2.146,8.2
+argue,at the movies,argue at the movies,Argue at the movies,5544,90,1.961,1.923,Saudi Arabia,1.136,Central African Republic,2.812,1.676,8.0
+use a mobile phone,in a job interview,use a mobile phone in a job interview,Use a mobile phone in a job interview,5488,90,1.941,1.923,Slovenia,1.312,Kazakhstan,2.807,1.495,8.9
+shout,on a bus,shout in anger on a bus,Shout on a bus,5592,90,1.939,1.913,Japan,1.376,Central African Republic,2.537,1.161,7.2
+read a newspaper,at a funeral,read the newspaper at a funeral ceremony,Read a newspaper at a funeral,5569,90,1.925,1.895,Bulgaria,1.045,South Korea,2.776,1.731,8.4
+curse or swear,in a library,curse/swear (use foul language) in the library,Curse or swear in a library,5597,90,1.89,1.893,Saudi Arabia,1.043,Sweden,3.328,2.285,8.9
+shout,in a restaurant,shout in anger in a restaurant,Shout in a restaurant,5604,90,1.854,1.855,Serbia,1.424,Central African Republic,2.551,1.127,6.0
+argue,in a library,argue in the library,Argue in a library,5574,90,1.879,1.844,Saudi Arabia,1.333,Finland,2.969,1.636,6.5
+bargain,at a funeral,"bargain (exchange goods, services, or privileges) at a funeral ceremony",Bargain at a funeral,5577,90,1.821,1.832,North Macedonia,1.233,Benin,3.311,2.078,9.1
+listen to music on headphones,at a funeral,listen to music on headphones at a funeral ceremony,Listen to music on headphones at a funeral,5572,90,1.818,1.806,Serbia,1.236,Benin,2.847,1.611,8.6
+shout,at the movies,shout in anger at the movies,Shout at the movies,5637,90,1.798,1.801,Saudi Arabia,1.227,Somalia,2.638,1.411,7.1
+flirt,in a job interview,flirt in a job interview,Flirt in a job interview,5522,89,1.803,1.772,Japan,1.35,Russia,2.569,1.219,7.4
+flirt,at a funeral,flirt at a funeral ceremony,Flirt at a funeral,5507,89,1.721,1.736,Saudi Arabia,1.143,Central African Republic,2.29,1.147,5.8
+curse or swear,at a funeral,curse/swear (use foul language) at a funeral ceremony,Curse or swear at a funeral,5560,90,1.728,1.729,North Macedonia,1.152,Finland,2.571,1.419,7.3
+argue,at a funeral,argue at a funeral ceremony,Argue at a funeral,5561,90,1.734,1.725,Mozambique,1.236,Central African Republic,2.544,1.308,6.1
+sing,in a library,sing in the library,Sing in a library,5552,90,1.747,1.717,Iran,1.16,Australia,2.429,1.269,5.6
+eat,in a job interview,eat in a job interview,Eat in a job interview,5561,90,1.733,1.708,France,1.148,Turkey,2.8,1.652,6.2
+laugh out loud,at a funeral,laugh out loud at a funeral ceremony,Laugh out loud at a funeral,5599,90,1.648,1.652,Sri Lanka,1.143,Finland,2.765,1.622,6.9
+shout,in a library,shout in anger in the library,Shout in a library,5592,90,1.624,1.597,Georgia,1.214,Central African Republic,2.429,1.215,5.0
+shout,in a job interview,shout in anger in a job interview,Shout in a job interview,5605,90,1.609,1.579,Saudi Arabia,1.045,Somalia,2.25,1.205,4.9
+listen to music on headphones,in a job interview,listen to music on headphones in a job interview,Listen to music on headphones in a job interview,5555,90,1.585,1.555,Spain,1.163,Central African Republic,2.294,1.131,5.9
+curse or swear,in a job interview,curse/swear (use foul language) in a job interview,Curse or swear in a job interview,5555,90,1.573,1.526,Saudi Arabia,1.048,Central African Republic,2.435,1.387,5.2
+kiss,in a job interview,kiss (on the mouth) in a job interview,Kiss in a job interview,5493,88,1.528,1.507,Zimbabwe,1.069,Central African Republic,2.294,1.225,4.7

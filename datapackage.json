@@ -1,0 +1,313 @@
+{
+  "name": "everyday-norms",
+  "title": "Everyday Norms in 90 Societies: Is It OK to Kiss in the Park?",
+  "description": "How appropriate people think 150 everyday acts are, such as eating on a bus, laughing at work, kissing in a park or singing at a funeral, in 90 societies, from a 2023-24 survey of 25,000 people by the Global Social Norms network. Crying at a funeral is fine almost everywhere; singing at one is unthinkable in Saudi Arabia and fine in the Caribbean. Finland is the most permissive society and Algeria the strictest.",
+  "status": "enriched",
+  "version": "1.0",
+  "keywords": [
+    "social norms by country",
+    "everyday norms",
+    "cultural differences",
+    "what is appropriate in public",
+    "Global Social Norms",
+    "tightness looseness",
+    "norms across cultures",
+    "public behaviour norms",
+    "is it rude to",
+    "cross-cultural survey"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 (OSF project sh4rb licence). Credit the Global Social Norms network and Eriksson et al. (2025).",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eriksson, Strimling, Vartanova, Simpson et al., How everyday norms vary (OSF project sh4rb): gsn-situations-clean-long.csv",
+      "path": "https://osf.io/sh4rb/"
+    },
+    {
+      "title": "Eriksson et al. (2025), Everyday norms have become more permissive over time and vary across cultures, Communications Psychology 3, 145",
+      "path": "https://doi.org/10.1038/s44271-025-00324-4"
+    },
+    {
+      "title": "Global Social Norms network: Everyday Norms study",
+      "path": "https://www.globalsocialnorms.org/everyday-norms"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-12"
+  },
+  "resources": [
+    {
+      "name": "norms-worldwide",
+      "path": "data/norms-worldwide.csv",
+      "title": "How appropriate each of 150 everyday acts is, worldwide",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "behaviour",
+            "type": "string",
+            "description": "The act (15: eat, talk, laugh out loud, cry, kiss, flirt, sing, shout, argue, curse or swear, bargain, read a newspaper, listen to music on headphones, use a mobile phone, rest or sleep)."
+          },
+          {
+            "name": "situation",
+            "type": "string",
+            "description": "Where (10: at a party, on the sidewalk, in a library, on a bus, at a funeral, in a restaurant, at the movies, in a public park, at work, in a job interview)."
+          },
+          {
+            "name": "scenario",
+            "type": "string",
+            "description": "The wording respondents saw (in English; the survey was translated)."
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Short label for the act and place."
+          },
+          {
+            "name": "ratings",
+            "type": "integer",
+            "description": "Ratings worldwide."
+          },
+          {
+            "name": "societies",
+            "type": "integer",
+            "description": "Societies with ratings."
+          },
+          {
+            "name": "mean_rating",
+            "type": "number",
+            "description": "Mean of all ratings worldwide, on a scale from 1 (extremely inappropriate) to 6 (extremely appropriate)."
+          },
+          {
+            "name": "mean_of_society_means",
+            "type": "number",
+            "description": "Average of the societies' means, each society counting once."
+          },
+          {
+            "name": "lowest_society",
+            "type": "string",
+            "description": "Society with the lowest mean, among those with at least 20 ratings for this act."
+          },
+          {
+            "name": "lowest_society_mean",
+            "type": "number",
+            "description": "Its mean rating."
+          },
+          {
+            "name": "highest_society",
+            "type": "string",
+            "description": "Society with the highest mean, among those with at least 20 ratings."
+          },
+          {
+            "name": "highest_society_mean",
+            "type": "number",
+            "description": "Its mean rating."
+          },
+          {
+            "name": "society_range",
+            "type": "number",
+            "description": "highest_society_mean minus lowest_society_mean: how much societies disagree."
+          },
+          {
+            "name": "appropriate_percent",
+            "type": "number",
+            "description": "Percent of all ratings that are 4 or more (on the appropriate side)."
+          }
+        ],
+        "primaryKey": [
+          "behaviour",
+          "situation"
+        ]
+      }
+    },
+    {
+      "name": "norms-by-country",
+      "path": "data/norms-by-country.csv",
+      "title": "How appropriate each act is, by society",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Society as the study names it: mostly countries, plus a few groups such as Caribbean."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "Code the study uses (ISO 3166-1 alpha-3 where a country)."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Study's region: West, Asia, Africa or Latin America."
+          },
+          {
+            "name": "behaviour",
+            "type": "string",
+            "description": "The act."
+          },
+          {
+            "name": "situation",
+            "type": "string",
+            "description": "Where."
+          },
+          {
+            "name": "ratings",
+            "type": "integer",
+            "description": "Ratings for this act in this society (each respondent rated a random subset, so this can be small: filter on it)."
+          },
+          {
+            "name": "mean_rating",
+            "type": "number",
+            "description": "Mean rating, on a scale from 1 (extremely inappropriate) to 6 (extremely appropriate)."
+          },
+          {
+            "name": "appropriate_percent",
+            "type": "number",
+            "description": "Percent of ratings 4 or more."
+          },
+          {
+            "name": "ratings_attention_passed",
+            "type": "integer",
+            "description": "Ratings from respondents who passed the survey's attention check."
+          },
+          {
+            "name": "mean_rating_attention_passed",
+            "type": "number",
+            "description": "Mean rating among them."
+          }
+        ],
+        "primaryKey": [
+          "country",
+          "behaviour",
+          "situation"
+        ]
+      }
+    },
+    {
+      "name": "societies",
+      "path": "data/societies.csv",
+      "title": "The 90 societies, ranked by how permissive their norms are",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Society."
+          },
+          {
+            "name": "iso3",
+            "type": "string",
+            "description": "Code."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Region."
+          },
+          {
+            "name": "respondents",
+            "type": "integer",
+            "description": "Survey respondents."
+          },
+          {
+            "name": "ratings",
+            "type": "integer",
+            "description": "Ratings given."
+          },
+          {
+            "name": "permissiveness",
+            "type": "number",
+            "description": "Average of the society's mean ratings over the acts it rated (higher = more acts seen as appropriate). A simple summary computed here, not the study's own index."
+          },
+          {
+            "name": "situated_behaviours",
+            "type": "integer",
+            "description": "Acts with at least one rating (of 150)."
+          }
+        ],
+        "primaryKey": [
+          "country"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "where-societies-disagree",
+      "title": "Singing at a funeral is unthinkable in Saudi Arabia and fine in the Caribbean",
+      "description": "The 15 everyday acts on which societies disagree most: the lowest and highest society means, on a scale from 1 (extremely inappropriate) to 6 (extremely appropriate), among societies with at least 20 ratings for the act. Flirting and laughing out loud are the other big dividers.",
+      "resourceName": "norms-worldwide",
+      "specType": "plot",
+      "spec": {
+        "height": 460,
+        "marginLeft": 260,
+        "x": {
+          "grid": true,
+          "domain": [
+            1,
+            6
+          ],
+          "label": "Mean rating (1 extremely inappropriate, 6 extremely appropriate)"
+        },
+        "y": {
+          "label": null
+        },
+        "marks": [
+          {
+            "type": "ruleY",
+            "y": "label",
+            "x1": "lowest_society_mean",
+            "x2": "highest_society_mean",
+            "stroke": "#b7bcc4",
+            "filter": [
+              {
+                "field": "society_range",
+                "gte": 3.4
+              }
+            ]
+          },
+          {
+            "type": "dot",
+            "y": "label",
+            "x": "lowest_society_mean",
+            "fill": "#8b929d",
+            "stroke": "#8b929d",
+            "r": 4,
+            "filter": [
+              {
+                "field": "society_range",
+                "gte": 3.4
+              }
+            ]
+          },
+          {
+            "type": "dot",
+            "y": "label",
+            "x": "highest_society_mean",
+            "fill": "#111827",
+            "stroke": "#111827",
+            "r": 4,
+            "filter": [
+              {
+                "field": "society_range",
+                "gte": 3.4
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

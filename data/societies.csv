@@ -1,0 +1,91 @@
+country,iso3,region,respondents,ratings,permissiveness,situated_behaviours
+Finland,FIN,West,343,10010,3.938,150
+Kazakhstan,KAZ,Asia,208,7533,3.651,150
+Sweden,SWE,West,300,9556,3.639,150
+Costa Rica,CRI,Latin America,97,2891,3.601,150
+Netherlands,NLD,West,154,5945,3.596,150
+Denmark,DNK,West,232,8770,3.594,150
+Ireland,IRL,West,250,7469,3.586,150
+New Zealand,NZL,West,205,6984,3.585,150
+Germany,DEU,West,221,6346,3.584,150
+Iceland,ISL,West,277,8325,3.558,150
+Singapore,SGP,Asia,202,6274,3.548,150
+Estonia,EST,West,252,7595,3.531,150
+Chile,CHL,Latin America,71,1993,3.497,150
+Argentina,ARG,Latin America,267,7559,3.481,150
+Uruguay,URY,Latin America,214,7545,3.481,150
+Canada,CAN,West,454,15908,3.468,150
+Romania,ROU,West,245,7334,3.458,150
+Greece,GRC,West,442,13009,3.456,150
+Malaysia,MYS,Asia,382,11923,3.452,150
+United Kingdom,GBR,West,208,6188,3.432,150
+Sri Lanka,LKA,Asia,103,2922,3.421,150
+Italy,ITA,West,437,16461,3.418,150
+Czechia,CZE,West,223,7176,3.411,150
+Russia,RUS,West,533,20894,3.405,150
+Israel,ISR,West,326,9893,3.4,150
+Slovenia,SVN,West,250,7228,3.396,150
+Hungary,HUN,West,386,11496,3.394,150
+Philippines,PHL,Asia,218,6911,3.39,150
+Spain,ESP,West,201,6105,3.363,150
+Mauritius,MUS,Africa,57,2145,3.358,150
+Colombia,COL,Latin America,334,9817,3.353,150
+Martinique,MTQ,West,161,4415,3.352,150
+South Korea,KOR,Asia,545,21537,3.346,150
+Namibia,NAM,Africa,18,613,3.34,150
+United States,USA,West,829,25026,3.335,150
+Croatia,HRV,West,279,8498,3.332,150
+Malta,MLT,West,225,6284,3.325,150
+Gibraltar,GIB,West,83,3129,3.321,150
+Lithuania,LTU,West,225,7568,3.288,150
+Mexico,MEX,Latin America,469,17931,3.288,150
+India,IND,Asia,282,8439,3.269,150
+Slovakia,SVK,West,229,7239,3.267,150
+Caribbean,TTO,Latin America,94,3229,3.26,150
+Poland,POL,West,366,10853,3.259,150
+Kosovo,XKX,West,204,7265,3.247,150
+Moldova,MDA,West,328,9582,3.242,150
+Bosnia and Herzegovina,BIH,West,243,9221,3.234,150
+Australia,AUS,West,564,16372,3.233,150
+China,CHN,Asia,209,8320,3.227,150
+Guatemala,GTM,Latin America,294,10698,3.223,150
+Cuba,CUB,Latin America,279,8083,3.221,150
+Kuwait,KWT,Asia,231,8231,3.205,130
+France,FRA,West,233,9207,3.198,150
+Vietnam,VNM,Asia,146,5657,3.197,150
+Portugal,PRT,West,124,4931,3.19,150
+Bulgaria,BGR,West,105,3790,3.165,150
+Honduras,HND,Latin America,267,7282,3.164,150
+Serbia,SRB,West,653,21384,3.145,150
+Benin,BEN,Africa,222,8855,3.144,150
+North Macedonia,MKD,West,175,6723,3.111,150
+Peru,PER,Latin America,417,15477,3.07,150
+Turkey,TUR,Asia,255,10162,3.046,150
+Azerbaijan,AZE,Asia,290,8544,3.041,150
+Latvia,LVA,West,204,6545,3.039,150
+Bolivia,BOL,Latin America,659,22443,3.023,150
+Georgia,GEO,Asia,239,8308,3.016,150
+Brazil,BRA,Latin America,910,30416,2.995,150
+Japan,JPN,Asia,416,12270,2.994,150
+Armenia,ARM,Asia,466,13848,2.989,150
+Cameroon,CMR,Africa,283,10228,2.985,150
+Nigeria,NGA,Africa,319,8957,2.976,150
+Taiwan,TWN,Asia,235,9320,2.975,150
+El Salvador,SLV,Latin America,487,14099,2.959,150
+Morocco,MAR,Africa,214,5955,2.951,150
+Pakistan,PAK,Asia,996,30157,2.894,150
+Chad,TCD,Africa,49,1738,2.872,150
+Ethiopia,ETH,Africa,57,1538,2.869,150
+Mozambique,MOZ,Africa,227,8444,2.837,150
+Bangladesh,BGD,Asia,434,14610,2.825,150
+Zimbabwe,ZWE,Africa,194,5205,2.819,150
+Somalia,SOM,Africa,191,6486,2.806,150
+Iran,IRN,Asia,263,7939,2.782,150
+DRCongo,COD,Africa,281,10127,2.778,150
+Zambia,ZMB,Africa,302,10991,2.775,150
+Yemen,YEM,Asia,208,5820,2.711,150
+Central African Republic,CAF,Africa,258,10196,2.701,150
+Saudi Arabia,SAU,Asia,81,3073,2.649,140
+Mongolia,MNG,Asia,16,539,2.642,148
+Rwanda,RWA,Africa,242,7777,2.472,150
+Algeria,DZA,Africa,55,2151,2.469,150
