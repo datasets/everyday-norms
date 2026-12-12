@@ -242,7 +242,7 @@
       "specType": "plot",
       "spec": {
         "height": 460,
-        "marginLeft": 260,
+        "marginLeft": 310,
         "x": {
           "grid": true,
           "domain": [
