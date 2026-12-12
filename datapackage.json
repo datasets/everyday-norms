@@ -1,7 +1,7 @@
 {
   "name": "everyday-norms",
   "title": "Everyday Norms in 90 Societies: Is It OK to Kiss in the Park?",
-  "description": "How appropriate people think 150 everyday acts are, such as eating on a bus, laughing at work, kissing in a park or singing at a funeral, in 90 societies, from a 2023-24 survey of 25,000 people by the Global Social Norms network. Crying at a funeral is fine almost everywhere; singing at one is unthinkable in Saudi Arabia and fine in the Caribbean. Finland is the most permissive society and Algeria the strictest.",
+  "description": "How appropriate people think up to 150 everyday acts are, such as eating on a bus, laughing at work, kissing in a park or singing at a funeral, in 90 societies, from a 2023-24 survey of 25,000 people by the Global Social Norms network. Among those surveyed, crying at a funeral is fine almost everywhere, while singing at one is rated close to extremely inappropriate in Saudi Arabia and broadly fine in the Caribbean.",
   "status": "enriched",
   "version": "1.0",
   "keywords": [
@@ -53,7 +53,7 @@
           {
             "name": "behaviour",
             "type": "string",
-            "description": "The act (15: eat, talk, laugh out loud, cry, kiss, flirt, sing, shout, argue, curse or swear, bargain, read a newspaper, listen to music on headphones, use a mobile phone, rest or sleep)."
+            "description": "The act (15: eat, talk, laugh out loud, cry, kiss, flirt, sing, shout, argue, curse or swear, bargain, read a newspaper, listen to music on headphones, use a mobile phone, rest)."
           },
           {
             "name": "situation",
@@ -138,7 +138,7 @@
           {
             "name": "country",
             "type": "string",
-            "description": "Society as the study names it: mostly countries, plus a few groups such as Caribbean."
+            "description": "Society as the study names it: mostly countries; Caribbean pools respondents from several Caribbean countries (its code TTO is the study's, not Trinidad and Tobago alone)."
           },
           {
             "name": "iso3",
@@ -168,22 +168,12 @@
           {
             "name": "mean_rating",
             "type": "number",
-            "description": "Mean rating, on a scale from 1 (extremely inappropriate) to 6 (extremely appropriate)."
+            "description": "Mean rating, on a scale from 1 (extremely inappropriate) to 6 (extremely appropriate). Blank where fewer than 5 ratings."
           },
           {
             "name": "appropriate_percent",
             "type": "number",
-            "description": "Percent of ratings 4 or more."
-          },
-          {
-            "name": "ratings_attention_passed",
-            "type": "integer",
-            "description": "Ratings from respondents who passed the survey's attention check."
-          },
-          {
-            "name": "mean_rating_attention_passed",
-            "type": "number",
-            "description": "Mean rating among them."
+            "description": "Percent of ratings 4 or more. Blank where fewer than 5 ratings."
           }
         ],
         "primaryKey": [
@@ -246,8 +236,8 @@
   "views": [
     {
       "name": "where-societies-disagree",
-      "title": "Singing at a funeral is unthinkable in Saudi Arabia and fine in the Caribbean",
-      "description": "The 15 everyday acts on which societies disagree most: the lowest and highest society means, on a scale from 1 (extremely inappropriate) to 6 (extremely appropriate), among societies with at least 20 ratings for the act. Flirting and laughing out loud are the other big dividers.",
+      "title": "Singing at a funeral: close to unthinkable for Saudi respondents, fine for Caribbean ones",
+      "description": "The 15 everyday acts on which the societies surveyed disagree most: the lowest and highest society means, on a scale from 1 (extremely inappropriate) to 6 (extremely appropriate), among societies with at least 20 ratings for the act (grey: lowest, black: highest). Flirting and laughing out loud are the other big dividers.",
       "resourceName": "norms-worldwide",
       "specType": "plot",
       "spec": {
