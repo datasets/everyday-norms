@@ -8,6 +8,7 @@ Denmark,DNK,West,232,8770,3.594,150
 Ireland,IRL,West,250,7469,3.586,150
 New Zealand,NZL,West,205,6984,3.585,150
 Germany,DEU,West,221,6346,3.584,150
+Namibia,NAM,Africa,18,287,3.582,54
 Iceland,ISL,West,277,8325,3.558,150
 Singapore,SGP,Asia,202,6274,3.548,150
 Estonia,EST,West,252,7595,3.531,150
@@ -32,7 +33,6 @@ Mauritius,MUS,Africa,57,2145,3.358,150
 Colombia,COL,Latin America,334,9817,3.353,150
 Martinique,MTQ,West,161,4415,3.352,150
 South Korea,KOR,Asia,545,21537,3.346,150
-Namibia,NAM,Africa,18,613,3.34,150
 United States,USA,West,829,25026,3.335,150
 Croatia,HRV,West,279,8498,3.332,150
 Malta,MLT,West,225,6284,3.325,150
@@ -86,6 +86,6 @@ Zambia,ZMB,Africa,302,10991,2.775,150
 Yemen,YEM,Asia,208,5820,2.711,150
 Central African Republic,CAF,Africa,258,10196,2.701,150
 Saudi Arabia,SAU,Asia,81,3073,2.649,140
-Mongolia,MNG,Asia,16,539,2.642,148
+Mongolia,MNG,Asia,16,193,2.518,36
 Rwanda,RWA,Africa,242,7777,2.472,150
 Algeria,DZA,Africa,55,2151,2.469,150

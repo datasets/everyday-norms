@@ -54,13 +54,17 @@ for (country, b, s), (n, tot, ap) in sorted(acc.items()):
 with open('data/norms-by-country.csv', 'w', newline='', encoding='utf-8') as f:
     w = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator='\n'); w.writeheader(); w.writerows(rows)
 
+# Every summary below uses only published cells (MIN_SHOWN ratings or more), so a blanked
+# cell cannot be recovered by differencing a total against the published cells.
+shown_keys = {k for k, (n, _, _) in acc.items() if n >= MIN_SHOWN}
 g_rows = []
-for (b, s), (n, tot, ap) in glob.items():
-    cells = [(c, n_) for (c, bb, ss), (n_, _, _) in acc.items() if bb == b and ss == s]
-    means = [exact[(c, b, s)] for c, _ in cells]
+for (b, s) in sorted({(k[1], k[2]) for k in acc}):
+    keys = [k for k in shown_keys if k[1] == b and k[2] == s]
+    n = sum(acc[k][0] for k in keys); tot = sum(acc[k][1] for k in keys); ap = sum(acc[k][2] for k in keys)
+    means = [exact[k] for k in keys]
     # Extremes only from societies with at least MIN_RATINGS ratings for this behaviour, so that
     # a handful of answers cannot set the range.
-    solid = [c for c, n_ in cells if n_ >= MIN_RATINGS]
+    solid = [k[0] for k in keys if acc[k][0] >= MIN_RATINGS]
     lo = min(solid, key=lambda c: exact[(c, b, s)]); hi = max(solid, key=lambda c: exact[(c, b, s)])
     g_rows.append({'behaviour': BEHAVIOUR[b], 'situation': SITUATION[s], 'scenario': scenario_text[(b, s)],
                    'label': f'{BEHAVIOUR[b].capitalize()} {SITUATION[s]}',
@@ -76,7 +80,7 @@ with open('data/norms-worldwide.csv', 'w', newline='', encoding='utf-8') as f:
 
 c_rows = []
 for country, (code, region) in sorted(meta.items()):
-    cr = [k for k in acc if k[0] == country]
+    cr = [k for k in shown_keys if k[0] == country]
     c_rows.append({'country': country, 'iso3': code, 'region': region, 'respondents': len(respondents[country]),
                    'ratings': sum(acc[k][0] for k in cr),
                    'permissiveness': round(sum(exact[k] for k in cr) / len(cr), 3), 'situated_behaviours': len(cr)})

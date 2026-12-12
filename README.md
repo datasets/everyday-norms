@@ -2,7 +2,7 @@ Is it all right to eat on a bus, laugh out loud at work or kiss in a park? It de
 
 ## What stands out
 
-- **Some things are accepted almost everywhere.** Eating in a restaurant is the most accepted act (95% of answers on the appropriate side) and crying at a funeral is fine almost everywhere (91%). Shouting in anger in a library, cursing in a job interview and kissing in a job interview are the least accepted (about 5% each).
+- **Some things are accepted almost everywhere.** Eating in a restaurant is the most accepted act (95% of answers on the appropriate side) and crying at a funeral is fine almost everywhere (91%). Shouting in anger in a library, cursing in a job interview and kissing in a job interview are among the least accepted (about 5% each).
 - **Singing at a funeral divides the societies surveyed most.** It averages 1.0 among Saudi respondents, close to "extremely inappropriate", and 4.9 among those in the Caribbean (about 20 ratings each). Flirting and laughing out loud are the other big dividers.
 - **Kissing in a public park** scores 5.3 in Finland, 5.1 in Sweden and Denmark, but 1.8 in Yemen and 2.1 in Pakistan.
 - **Finnish respondents rate everyday acts most permissively** (average 3.9), ahead of Kazakhstan, Sweden, Costa Rica and the Netherlands; Algeria (2.5), Rwanda, Mongolia and Saudi Arabia are the strictest.
