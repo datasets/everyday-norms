@@ -238,144 +238,352 @@
       "name": "where-societies-disagree",
       "title": "Singing at a funeral: close to unthinkable for Saudi respondents, fine for Caribbean ones",
       "description": "The 15 everyday acts on which the societies surveyed disagree most: the lowest and highest society means, on a scale from 1 (extremely inappropriate) to 6 (extremely appropriate), among societies with at least 20 ratings for the act (grey: lowest, black: highest). Flirting and laughing out loud are the other big dividers.",
-      "resourceName": "norms-worldwide",
-      "specType": "plot",
+      "specType": "vega-lite",
       "spec": {
-        "height": 740,
-        "marginLeft": 14,
-        "x": {
-          "grid": true,
-          "domain": [
-            0.85,
-            6.15
-          ],
-          "label": "Mean rating, 1 to 6",
-          "ticks": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6
-          ],
-          "tickFormat": "d"
+        "width": "container",
+        "height": {
+          "step": 42
         },
-        "y": {
-          "label": null,
-          "domain": [
-            "Sing at a funeral",
-            "Flirt at a party",
-            "Laugh out loud at work",
-            "Flirt in a public park",
-            "Laugh out loud in a job interview",
-            "Flirt in a restaurant",
-            "Flirt on the sidewalk",
-            "Laugh out loud in a public park",
-            "Talk in a job interview",
-            "Kiss in a public park",
-            "Listen to music on headphones on the sidewalk",
-            "Rest in a public park",
-            "Use a mobile phone at a funeral",
-            "Rest on the sidewalk",
-            "Laugh out loud in a restaurant"
-          ],
-          "ticks": [],
-          "tickSize": 0
-        },
-        "marks": [
+        "transform": [
           {
-            "type": "ruleY",
-            "y": "label",
-            "x1": "lowest_society_mean",
-            "x2": "highest_society_mean",
-            "stroke": "#b7bcc4",
-            "filter": [
-              {
-                "field": "society_range",
-                "gte": 3.4
-              }
-            ]
+            "calculate": "toNumber(datum.society_range)",
+            "as": "rng"
           },
           {
-            "type": "dot",
-            "y": "label",
-            "x": "lowest_society_mean",
-            "fill": "#8b929d",
-            "stroke": "#8b929d",
-            "r": 4,
-            "filter": [
-              {
-                "field": "society_range",
-                "gte": 3.4
-              }
-            ]
+            "calculate": "toNumber(datum.lowest_society_mean)",
+            "as": "lo"
           },
           {
-            "type": "dot",
-            "y": "label",
-            "x": "highest_society_mean",
-            "fill": "#111827",
-            "stroke": "#111827",
-            "r": 4,
-            "filter": [
-              {
-                "field": "society_range",
-                "gte": 3.4
-              }
-            ]
+            "calculate": "toNumber(datum.highest_society_mean)",
+            "as": "hi"
           },
           {
-            "type": "text",
-            "y": "label",
-            "x": "lowest_society_mean",
-            "text": "label",
-            "dy": -13,
-            "dx": -4,
-            "textAnchor": "start",
-            "fill": "#374151",
-            "filter": [
-              {
-                "field": "society_range",
-                "gte": 3.4
-              }
-            ]
-          },
-          {
-            "type": "text",
-            "staticData": [
-              {
-                "label": "Sing at a funeral",
-                "x": 1.043,
-                "t": "Saudi 1.0"
-              }
-            ],
-            "x": "x",
-            "y": "label",
-            "text": "t",
-            "dy": 14,
-            "dx": -4,
-            "textAnchor": "start",
-            "fill": "#111827"
-          },
-          {
-            "type": "text",
-            "staticData": [
-              {
-                "label": "Sing at a funeral",
-                "x": 4.909,
-                "t": "Caribbean 4.9"
-              }
-            ],
-            "x": "x",
-            "y": "label",
-            "text": "t",
-            "dy": 14,
-            "textAnchor": "middle",
-            "fill": "#111827"
+            "filter": "datum.rng >= 3.4"
           }
         ],
-        "marginRight": 14
-      }
+        "layer": [
+          {
+            "mark": {
+              "type": "rule",
+              "color": "#b7bcc4"
+            },
+            "encoding": {
+              "y": {
+                "field": "label",
+                "type": "nominal",
+                "sort": {
+                  "field": "rng",
+                  "op": "max",
+                  "order": "descending"
+                },
+                "axis": null
+              },
+              "x": {
+                "field": "lo",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    0.9,
+                    6.1
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "title": "Mean rating, 1 to 6",
+                  "values": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "format": "d"
+                }
+              },
+              "x2": {
+                "field": "hi"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 70,
+              "color": "#8b929d",
+              "opacity": 1
+            },
+            "encoding": {
+              "y": {
+                "field": "label",
+                "type": "nominal",
+                "sort": {
+                  "field": "rng",
+                  "op": "max",
+                  "order": "descending"
+                },
+                "axis": null
+              },
+              "x": {
+                "field": "lo",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    0.9,
+                    6.1
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "title": "Mean rating, 1 to 6",
+                  "values": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "format": "d"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "label",
+                  "title": "Act"
+                },
+                {
+                  "field": "lowest_society",
+                  "title": "Lowest"
+                },
+                {
+                  "field": "lo",
+                  "title": "Mean rating",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 70,
+              "color": "#111827",
+              "opacity": 1
+            },
+            "encoding": {
+              "y": {
+                "field": "label",
+                "type": "nominal",
+                "sort": {
+                  "field": "rng",
+                  "op": "max",
+                  "order": "descending"
+                },
+                "axis": null
+              },
+              "x": {
+                "field": "hi",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    0.9,
+                    6.1
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "title": "Mean rating, 1 to 6",
+                  "values": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "format": "d"
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "label",
+                  "title": "Act"
+                },
+                {
+                  "field": "highest_society",
+                  "title": "Highest"
+                },
+                {
+                  "field": "hi",
+                  "title": "Mean rating",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dy": -13,
+              "dx": -4,
+              "fontSize": 12,
+              "color": "#374151"
+            },
+            "encoding": {
+              "y": {
+                "field": "label",
+                "type": "nominal",
+                "sort": {
+                  "field": "rng",
+                  "op": "max",
+                  "order": "descending"
+                },
+                "axis": null
+              },
+              "x": {
+                "field": "lo",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    0.9,
+                    6.1
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "title": "Mean rating, 1 to 6",
+                  "values": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "format": "d"
+                }
+              },
+              "text": {
+                "field": "label"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.label === 'Sing at a funeral'"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dy": 14,
+              "dx": -4,
+              "fontSize": 11,
+              "fontWeight": "bold",
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "label",
+                "type": "nominal",
+                "sort": {
+                  "field": "rng",
+                  "op": "max",
+                  "order": "descending"
+                },
+                "axis": null
+              },
+              "x": {
+                "field": "lo",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    0.9,
+                    6.1
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "title": "Mean rating, 1 to 6",
+                  "values": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "format": "d"
+                }
+              },
+              "text": {
+                "value": "Saudi 1.0"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.label === 'Sing at a funeral'"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "center",
+              "dy": 14,
+              "fontSize": 11,
+              "fontWeight": "bold",
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "label",
+                "type": "nominal",
+                "sort": {
+                  "field": "rng",
+                  "op": "max",
+                  "order": "descending"
+                },
+                "axis": null
+              },
+              "x": {
+                "field": "hi",
+                "type": "quantitative",
+                "scale": {
+                  "domain": [
+                    0.9,
+                    6.1
+                  ],
+                  "nice": false
+                },
+                "axis": {
+                  "title": "Mean rating, 1 to 6",
+                  "values": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                  ],
+                  "format": "d"
+                }
+              },
+              "text": {
+                "value": "Caribbean 4.9"
+              }
+            }
+          }
+        ]
+      },
+      "resources": [
+        "norms-worldwide"
+      ]
     }
   ]
 }
