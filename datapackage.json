@@ -241,18 +241,45 @@
       "resourceName": "norms-worldwide",
       "specType": "plot",
       "spec": {
-        "height": 460,
-        "marginLeft": 310,
+        "height": 640,
+        "marginLeft": 14,
         "x": {
           "grid": true,
           "domain": [
+            0.85,
+            6.15
+          ],
+          "label": "Mean rating, 1 to 6",
+          "ticks": [
             1,
+            2,
+            3,
+            4,
+            5,
             6
           ],
-          "label": "Mean rating (1 extremely inappropriate, 6 extremely appropriate)"
+          "tickFormat": "d"
         },
         "y": {
-          "label": null
+          "label": null,
+          "axis": null,
+          "domain": [
+            "Sing at a funeral",
+            "Flirt at a party",
+            "Laugh out loud at work",
+            "Flirt in a public park",
+            "Laugh out loud in a job interview",
+            "Flirt in a restaurant",
+            "Flirt on the sidewalk",
+            "Laugh out loud in a public park",
+            "Talk in a job interview",
+            "Kiss in a public park",
+            "Listen to music on headphones on the sidewalk",
+            "Rest in a public park",
+            "Use a mobile phone at a funeral",
+            "Rest on the sidewalk",
+            "Laugh out loud in a restaurant"
+          ]
         },
         "marks": [
           {
@@ -295,8 +322,58 @@
                 "gte": 3.4
               }
             ]
+          },
+          {
+            "type": "text",
+            "y": "label",
+            "x": "lowest_society_mean",
+            "text": "label",
+            "dy": -13,
+            "dx": -4,
+            "textAnchor": "start",
+            "fill": "#374151",
+            "filter": [
+              {
+                "field": "society_range",
+                "gte": 3.4
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "label": "Sing at a funeral",
+                "x": 1.043,
+                "t": "Saudi 1.0"
+              }
+            ],
+            "x": "x",
+            "y": "label",
+            "text": "t",
+            "dy": 14,
+            "dx": -4,
+            "textAnchor": "start",
+            "fill": "#111827"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "label": "Sing at a funeral",
+                "x": 4.909,
+                "t": "Caribbean 4.9"
+              }
+            ],
+            "x": "x",
+            "y": "label",
+            "text": "t",
+            "dy": 14,
+            "textAnchor": "middle",
+            "fill": "#111827"
           }
-        ]
+        ],
+        "marginRight": 14
       }
     }
   ]
