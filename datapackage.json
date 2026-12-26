@@ -241,7 +241,7 @@
       "resourceName": "norms-worldwide",
       "specType": "plot",
       "spec": {
-        "height": 640,
+        "height": 740,
         "marginLeft": 14,
         "x": {
           "grid": true,
@@ -262,7 +262,6 @@
         },
         "y": {
           "label": null,
-          "axis": null,
           "domain": [
             "Sing at a funeral",
             "Flirt at a party",
@@ -279,7 +278,9 @@
             "Use a mobile phone at a funeral",
             "Rest on the sidewalk",
             "Laugh out loud in a restaurant"
-          ]
+          ],
+          "ticks": [],
+          "tickSize": 0
         },
         "marks": [
           {
